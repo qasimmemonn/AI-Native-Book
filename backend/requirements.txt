@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+cohere
+qdrant-client
+beautifulsoup4
+requests
+python-dotenv
+slowapi
+lxml
+gradio
